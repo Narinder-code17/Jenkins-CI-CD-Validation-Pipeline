@@ -46,7 +46,7 @@ pipeline {
                 echo 'Running validation checks...'
 
                 bat '''
-                    if exist app\\index.html (
+                    if exist app\\missing.html (
                         echo VALIDATION PASSED: Required application file is available.
                     ) else (
                         echo VALIDATION FAILED: Required application file is missing.
